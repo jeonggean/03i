@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Undangan Khitan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Loading -->
+<div id="loading-overlay">
+  <div class="loading-ring"></div>
+  <div class="loading-text">MEMUAT UNDANGAN</div>
+</div>
+
+<!-- ===== COVER ===== -->
+<div id="cover">
+  <svg class="cover-ornament-top" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="95" stroke="#c9a84c" stroke-width="1"/>
+    <circle cx="100" cy="100" r="80" stroke="#c9a84c" stroke-width="0.5"/>
+    <path d="M100 5 L100 195 M5 100 L195 100" stroke="#c9a84c" stroke-width="0.5"/>
+    <path d="M100 5 L195 100 L100 195 L5 100 Z" stroke="#c9a84c" stroke-width="0.5"/>
+    <circle cx="100" cy="5" r="3" fill="#c9a84c"/>
+    <circle cx="195" cy="100" r="3" fill="#c9a84c"/>
+    <circle cx="100" cy="195" r="3" fill="#c9a84c"/>
+    <circle cx="5" cy="100" r="3" fill="#c9a84c"/>
+  </svg>
+
+  <!-- ★ FOTO COVER — lingkaran dengan cincin gold berputar -->
+  <div class="cover-bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+  <div class="cover-label">Undangan Khitan</div>
+  <div class="cover-title" id="child-name-cover">—</div>
+
+  <div class="cover-divider">
+    <div class="cover-divider-star">✦</div>
+  </div>
+
+  <div class="cover-dear">Kepada Yth.</div>
+  <div class="cover-guest" id="guest-name-cover">Tamu Undangan</div>
+
+  <button class="btn-open" onclick="openInvitation()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+    </svg>
+    <span>Buka Undangan</span>
+  </button>
+
+  <svg class="cover-ornament-bottom" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="100" cy="100" r="95" stroke="#c9a84c" stroke-width="1"/>
+    <circle cx="100" cy="100" r="80" stroke="#c9a84c" stroke-width="0.5"/>
+    <path d="M100 5 L100 195 M5 100 L195 100" stroke="#c9a84c" stroke-width="0.5"/>
+    <path d="M100 5 L195 100 L100 195 L5 100 Z" stroke="#c9a84c" stroke-width="0.5"/>
+  </svg>
+</div>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div id="main-content">
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-pattern"></div>
+
+      <!-- ★ FOTO HERO — bingkai melengkung mirip referensi -->
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-frame">
+          <!--
+            Untuk mengganti dengan foto asli:
+            <img src="foto-anak.jpg" alt="Foto Anak">
+          -->
+          <div class="hero-photo-placeholder">
+           <img src="hafiz.jpeg" alt="">
+            <span>Foto Anak</span>
+          </div>
+        </div>
+        <div class="hero-frame-deco tl"></div>
+        <div class="hero-frame-deco tr"></div>
+      </div>
+
+      <svg style="width:120px;margin:24px auto 24px;display:block;opacity:0.3" viewBox="0 0 120 40" fill="none">
+        <line x1="0" y1="20" x2="50" y2="20" stroke="#c9a84c" stroke-width="0.8"/>
+        <circle cx="60" cy="20" r="5" stroke="#c9a84c" stroke-width="0.8"/>
+        <circle cx="60" cy="20" r="2" fill="#c9a84c"/>
+        <line x1="70" y1="20" x2="120" y2="20" stroke="#c9a84c" stroke-width="0.8"/>
+        <line x1="60" y1="5" x2="60" y2="15" stroke="#c9a84c" stroke-width="0.8"/>
+        <line x1="60" y1="25" x2="60" y2="35" stroke="#c9a84c" stroke-width="0.8"/>
+      </svg>
+
+      <div class="hero-event-label">Syukuran Khitan</div>
+      <div class="hero-name" id="child-name-hero">—</div>
+
+      <div class="gold-divider" style="margin:20px auto">
+        <div class="gold-divider-dot"></div>
+      </div>
+
+      <div class="hero-son-of">Putra dari</div>
+      <div class="hero-parents" id="parents-name">Bapak &amp; Ibu</div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section id="quote-section" class="observe-me">
+    <div class="quote-arabic">وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ وَهُوَ يَعِظُهُ</div>
+    <div class="quote-text">"Dan ingatlah ketika Luqman berkata kepada anaknya, saat ia memberi nasihat kepadanya..."</div>
+    <div class="quote-source">— Luqman: 13 —</div>
+  </section>
+
+  <!-- ★ PROFIL SECTION -->
+  <section id="profil-section" class="observe-me">
+    <div class="section-label">Putra Kami</div>
+    <div class="section-title">Yang Dikhitan</div>
+    <div class="section-sub">Dengan penuh rasa syukur kepada Allah SWT,<br>kami mengumumkan khitan putra kami</div>
+
+    <!-- Foto anak besar -->
+    <div class="profil-anak-wrap">
+      <div class="profil-anak-photo-outer">
+        <div class="profil-anak-photo-inner">
+          <!--
+            Ganti dengan foto asli:
+            <img src="foto-anak.jpg" alt="Foto Anak">
+          -->
+          <div class="profil-anak-placeholder">
+            <img src="hafiz-2.jpeg" alt="">
+          </div>
+        </div>
+        <div class="profil-anak-badge">🌙</div>
+      </div>
+      <div class="profil-anak-name" id="profil-child-name">Muhammad Farhan</div>
+      <div class="profil-anak-sub">Putra dari</div>
+    </div>
+    <div class="profil-keluarga-wrap">
+        </div>
+        <div class="profil-keluarga-label">Orang Tua</div>
+        <div class="profil-keluarga-names">
+            <span id="profil-father-name">Bapak Hendra</span>
+            <span class="profil-keluarga-amp">&amp;</span>
+            <span id="profil-mother-name">Ibu Sari</span>
+        </div>
+    </div>
+  </section>
+
+  <!-- Event -->
+  <section id="event-section" class="observe-me">
+    <div class="section-label">Jadwal Acara</div>
+    <div class="section-title">Khitan &amp; Tasyakuran</div>
+    <div class="section-sub">Dengan penuh kebahagiaan, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara khitan putra kami</div>
+    <div class="event-cards-wrap">
+
+  <div class="event-card-formal">
+    <div class="event-card-formal-label">Dikhitan</div>
+    <div class="event-card-formal-divider"></div>
+    <div class="event-card-formal-date">Jumat, 27 Februari 2026</div>
+    <div class="event-card-formal-time">Pukul 15.30 WIB</div>
+  </div>
+
+  <div class="event-card-formal">
+    <div class="event-card-formal-label">Tasyakuran Khitan</div>
+    <div class="event-card-formal-divider"></div>
+    <div class="event-card-formal-date">Sabtu, 30 Mei 2026</div>
+    <div class="event-card-formal-time">Pukul 09.00 WIB — Selesai</div>
+    <div class="event-card-formal-place">
+      Ds. Pagongan RT 02/ RW 01 No.49<br>
+      <span>( Sebelah Timur SD Pagongan 2 / SD Datuk )</span>
+    </div>
+    <a href="https://maps.app.goo.gl/ZM7qB8X27bWvpwSMA?g_st=ic" target="_blank" class="btn-maps-formal">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+      </svg>
+      Google Maps
+    </a>
+  </div>
+
+</div>
+  </section>
+  <!-- Lokasi -->
+<section id="lokasi-section" class="observe-me">
+  <div class="section-label">Lokasi Acara</div>
+  <div class="section-title">Temukan Kami</div>
+
+  <div class="lokasi-card">
+    <div class="lokasi-map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.8729723669294!2d109.1285487!3d-6.9057900000000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9002c18553d%3A0xcec95aff171b47e3!2sWawan%20meubel%20Dongdang%20merpati!5e0!3m2!1sid!2sid!4v1778394006320!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="lokasi-info">
+      <div class="lokasi-address">
+        Ds. Pagongan RT 02/ RW 01 No.49<br>
+        <span>( Sebelah Timur SD Pagongan 2 / SD Datuk )</span>
+      </div>
+    </div>
+
+    <a href="https://maps.google.com" target="_blank" class="btn-lokasi-maps">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+      </svg>
+      Buka di Google Maps
+    </a>
+  </div>
+</section>
+
+  <!-- Foto Keluarga Full Bleed -->
+<div class="foto-keluarga-bleed">
+  <img src="keluarga-1.jpeg" alt="Foto Keluarga">
+  <!-- gradient fade bawah supaya nyambung ke countdown -->
+  <div class="foto-keluarga-fade"></div>
+</div>
+    <!-- Countdown -->
+  <section id="countdown-section" class="observe-me">
+    <div class="section-label" style="color:var(--gold)">Hitung Mundur</div>
+    <div class="section-title">Menuju Hari Istimewa</div>
+    <div class="section-sub">Minggu, 15 Juni 2025</div>
+
+    <div class="countdown-grid">
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-days">00</span>
+        <span class="countdown-label-sm">Hari</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-hours">00</span>
+        <span class="countdown-label-sm">Jam</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-mins">00</span>
+        <span class="countdown-label-sm">Menit</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-num" id="cd-secs">00</span>
+        <span class="countdown-label-sm">Detik</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp-section" class="observe-me">
+    <div class="section-label">Konfirmasi Kehadiran</div>
+    <div class="section-title">Ucapan &amp; Doa</div>
+    <div class="section-sub">Sampaikan ucapan dan konfirmasi kehadiran Anda</div>
+
+    <div class="rsvp-stats">
+      <div class="rsvp-stat">
+        <span class="rsvp-stat-num" id="stat-hadir">0</span>
+        <span class="rsvp-stat-label">Hadir</span>
+      </div>
+      <div class="rsvp-stat">
+        <span class="rsvp-stat-num" id="stat-tidak">0</span>
+        <span class="rsvp-stat-label">Tidak Hadir</span>
+      </div>
+      <div class="rsvp-stat">
+        <span class="rsvp-stat-num" id="stat-ragu">0</span>
+        <span class="rsvp-stat-label">Masih Ragu</span>
+      </div>
+    </div>
+
+    <div id="form-success" class="form-success">
+      ✓ Terima kasih! Ucapan Anda telah terkirim.
+    </div>
+
+    <div class="rsvp-form">
+      <input type="text" class="rsvp-input" id="inp-nama" placeholder="Nama Anda" required>
+      <textarea class="rsvp-textarea" id="inp-ucapan" placeholder="Tulis ucapan &amp; doa..."></textarea>
+      <select class="rsvp-select" id="inp-kehadiran">
+        <option value="">— Konfirmasi Kehadiran —</option>
+        <option value="Hadir">Hadir</option>
+        <option value="Tidak Hadir">Tidak Hadir</option>
+        <option value="Masih Ragu">Masih Ragu</option>
+      </select>
+      <button class="btn-kirim" id="btn-kirim" onclick="submitRSVP()">KIRIM</button>
+    </div>
+
+    <div class="comments-list" id="comments-list"></div>
+  </section>
+
+  <!-- Closing -->
+  <section id="closing-section" class="observe-me">
+    <div class="gold-divider" style="margin-bottom:32px">
+      <div class="gold-divider-dot"></div>
+    </div>
+    <div class="closing-title" id="closing-child">—</div>
+    <div class="closing-sub">
+      Merupakan suatu kehormatan dan kebahagiaan bagi kami,<br>
+      apabila Bapak/Ibu/Saudara/i berkenan hadir<br>
+      dan memberikan doa restu.<br><br>
+      Atas kehadiran dan doa restunya,<br>
+      kami mengucapkan terima kasih.
+    </div>
+    <div class="closing-hosts" id="closing-hosts">Bapak &amp; Ibu</div>
+    <div style="margin-top:32px;opacity:0.2">
+      <svg viewBox="0 0 120 40" fill="none" style="width:100px;margin:0 auto;display:block">
+        <line x1="0" y1="20" x2="50" y2="20" stroke="#c9a84c" stroke-width="0.8"/>
+        <circle cx="60" cy="20" r="5" stroke="#c9a84c" stroke-width="0.8"/>
+        <circle cx="60" cy="20" r="2" fill="#c9a84c"/>
+        <line x1="70" y1="20" x2="120" y2="20" stroke="#c9a84c" stroke-width="0.8"/>
+      </svg>
+    </div>
+  </section>
+
+</div>
+
+<!-- Bottom Nav -->
+<nav class="bottom-nav" id="bottom-nav">
+  <a href="#hero" class="nav-item active">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+      <polyline points="9 22 9 12 15 12 15 22"/>
+    </svg>
+    <span>Home</span>
+  </a>
+  <a href="#profil-section" class="nav-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="12" cy="8" r="4"/>
+      <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+    </svg>
+    <span>Profil</span>
+  </a>
+  <a href="#event-section" class="nav-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+      <line x1="16" y1="2" x2="16" y2="6"/>
+      <line x1="8" y1="2" x2="8" y2="6"/>
+      <line x1="3" y1="10" x2="21" y2="10"/>
+    </svg>
+    <span>Acara</span>
+  </a>
+  <a href="#rsvp-section" class="nav-item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+    </svg>
+    <span>RSVP</span>
+  </a>
+</nav>
+
+<button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M18 15l-6-6-6 6"/>
+  </svg>
+</button>
+
+<script>
+const CONFIG = {
+  childName   : "Hafiz Farzana Ahmad",
+  parentsName : "Bapak Ahmad Saefudin dan Ibu Dewi Supriatin",
+  fatherName  : "Bapak Ahmad Saefudin",
+  motherName  : "Ibu Dewi Supriatin",
+  eventDate   : "2026-05-30 09:00:00",
+  scriptURL   : "https://script.google.com/macros/s/AKfycbwDtXPb90ELQKQCSdYIImjOfO-JkpmieoohzeaFIkrT3p4xPQ7F0C4BCV09SYKRBhaL/exec",
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  const params    = new URLSearchParams(window.location.search);
+  const guestName = params.get('to')
+    ? decodeURIComponent(params.get('to').replace(/\+/g,' '))
+    : 'Tamu Undangan';
+
+  document.getElementById('child-name-cover').textContent   = CONFIG.childName;
+  document.getElementById('guest-name-cover').textContent   = guestName;
+  document.getElementById('child-name-hero').textContent    = CONFIG.childName;
+  document.getElementById('parents-name').textContent       = CONFIG.parentsName;
+  document.getElementById('closing-child').textContent      = CONFIG.childName;
+  document.getElementById('closing-hosts').textContent      = CONFIG.parentsName;
+  document.getElementById('profil-child-name').textContent  = CONFIG.childName;
+  document.getElementById('profil-father-name').textContent = CONFIG.fatherName;
+  document.getElementById('profil-mother-name').textContent = CONFIG.motherName;
+
+  setTimeout(() => {
+    document.querySelectorAll(
+      '.cover-bismillah,.cover-label,.cover-title,.cover-divider,.cover-dear,.cover-guest,.btn-open'
+    ).forEach(el => { el.style.opacity = '1'; el.style.transform = 'none'; });
+  }, 200);
+
+  setTimeout(() => {
+    const overlay = document.getElementById('loading-overlay');
+    overlay.style.opacity    = '0';
+    overlay.style.visibility = 'hidden';
+  }, 1200);
+
+  startCountdown();
+  loadComments();
+  createParticles();
+});
+
+function openInvitation() {
+  const cover = document.getElementById('cover');
+  const main  = document.getElementById('main-content');
+  const nav   = document.getElementById('bottom-nav');
+  cover.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+  cover.style.opacity    = '0';
+  cover.style.transform  = 'scale(1.05)';
+  setTimeout(() => {
+    cover.style.display = 'none';
+    main.style.display  = 'block';
+    nav.style.display   = 'flex';
+    setTimeout(() => document.getElementById('hero').classList.add('animate-in'), 100);
+    setupScrollObserver();
+    setupScrollEvents();
+    startCountdown();
+    loadComments();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, 800);
+}
+
+function setupScrollObserver() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-in');
+        entry.target.querySelectorAll('.comment-item').forEach((item, i) => {
+          setTimeout(() => item.classList.add('visible'), i * 100);
+        });
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.observe-me, #hero').forEach(el => observer.observe(el));
+}
+
+function setupScrollEvents() {
+  const scrollTop = document.getElementById('scroll-top');
+  const navItems  = document.querySelectorAll('.nav-item');
+  const sections  = ['hero','profil-section','event-section','rsvp-section'];
+  window.addEventListener('scroll', () => {
+    scrollTop.classList.toggle('visible', window.scrollY > 400);
+    let current = 'hero';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 200) current = id;
+    });
+    navItems.forEach(item => {
+      item.classList.toggle('active', item.getAttribute('href') === '#' + current);
+    });
+    const hero = document.getElementById('hero');
+    if (hero) hero.style.backgroundPositionY = (window.scrollY * 0.3) + 'px';
+  });
+}
+
+function startCountdown() {
+  const target = new Date(CONFIG.eventDate).getTime();
+  function update() {
+    const diff = target - Date.now();
+    if (diff <= 0) {
+      ['days','hours','mins','secs'].forEach(k => {
+        const el = document.getElementById('cd-' + k);
+        if (el) el.textContent = '00';
+      });
+      return;
+    }
+    const parts = [
+      Math.floor(diff / 86400000),
+      Math.floor((diff % 86400000) / 3600000),
+      Math.floor((diff % 3600000)  / 60000),
+      Math.floor((diff % 60000)    / 1000),
+    ];
+    ['days','hours','mins','secs'].forEach((k, i) => {
+      const el = document.getElementById('cd-' + k);
+      if (el) animateNum(el, String(parts[i]).padStart(2,'0'));
+    });
+  }
+  update();
+  setInterval(update, 1000);
+}
+
+function animateNum(el, newVal) {
+  if (el.textContent === newVal) return;
+  el.style.cssText += 'transform:translateY(-10px);opacity:0;transition:all 0.2s ease';
+  setTimeout(() => {
+    el.textContent = newVal;
+    el.style.cssText += 'transform:translateY(0);opacity:1';
+  }, 200);
+}
+
+async function submitRSVP() {
+  const nama      = document.getElementById('inp-nama').value.trim();
+  const ucapan    = document.getElementById('inp-ucapan').value.trim();
+  const kehadiran = document.getElementById('inp-kehadiran').value;
+  if (!nama)      { shakeInput('inp-nama');      return; }
+  if (!kehadiran) { shakeInput('inp-kehadiran'); return; }
+  const btn = document.getElementById('btn-kirim');
+  btn.disabled = true; btn.textContent = 'MENGIRIM...';
+  try {
+    const fd = new FormData();
+    fd.append('nama', nama); fd.append('ucapan', ucapan);
+    fd.append('kehadiran', kehadiran);
+    fd.append('timestamp', new Date().toLocaleString('id-ID'));
+    await fetch(CONFIG.scriptURL, { method:'POST', body:fd, mode:'no-cors' });
+    document.getElementById('inp-nama').value = '';
+    document.getElementById('inp-ucapan').value = '';
+    document.getElementById('inp-kehadiran').value = '';
+    const s = document.getElementById('form-success');
+    s.style.display = 'block';
+    setTimeout(() => s.style.display = 'none', 4000);
+    fireConfetti();
+    setTimeout(loadComments, 1500);
+  } catch (err) { alert('Gagal mengirim. Silakan coba lagi.'); }
+  btn.disabled = false; btn.textContent = 'KIRIM';
+}
+
+function shakeInput(id) {
+  const el = document.getElementById(id);
+  el.style.borderColor = '#c62828';
+  let n = 0;
+  const t = setInterval(() => {
+    el.style.transform = n % 2 === 0 ? 'translateX(-6px)' : 'translateX(6px)';
+    if (++n > 5) { clearInterval(t); el.style.transform = ''; }
+  }, 60);
+  setTimeout(() => el.style.borderColor = '', 2000);
+}
+
+async function loadComments() {
+  const listEl = document.getElementById('comments-list');
+  if (!listEl) return;
+  try {
+    const res  = await fetch(CONFIG.scriptURL + '?action=get');
+    const data = await res.json();
+    if (!data || !data.data) return;
+    const rows = data.data;
+    let h=0, t=0, r=0;
+    rows.forEach(row => {
+      if (row.kehadiran === 'Hadir') h++;
+      else if (row.kehadiran === 'Tidak Hadir') t++;
+      else r++;
+    });
+    animateCountUp('stat-hadir', h);
+    animateCountUp('stat-tidak', t);
+    animateCountUp('stat-ragu',  r);
+    listEl.innerHTML = '';
+    [...rows].reverse().forEach((row, i) => {
+      const init  = row.nama ? row.nama.charAt(0).toUpperCase() : '?';
+      const badge = row.kehadiran === 'Hadir' ? 'badge-hadir' :
+                    row.kehadiran === 'Tidak Hadir' ? 'badge-tidak' : 'badge-ragu';
+      const div = document.createElement('div');
+      div.className = 'comment-item';
+      div.innerHTML = `<div style="display:flex;gap:12px;align-items:flex-start">
+        <div class="comment-avatar">${init}</div>
+        <div style="flex:1">
+          <div class="comment-meta">
+            <span class="comment-name">${escapeHtml(row.nama)}</span>
+            <span class="comment-badge ${badge}">${row.kehadiran||''}</span>
+          </div>
+          <div class="comment-text">${escapeHtml(row.ucapan||'')}</div>
+          <div class="comment-date">${row.timestamp||''}</div>
+        </div></div>`;
+      listEl.appendChild(div);
+      setTimeout(() => div.classList.add('visible'), i * 80);
+    });
+  } catch (e) {
+    listEl.innerHTML = `<div style="text-align:center;color:#bbb;font-size:13px;padding:20px">Belum ada ucapan. Jadilah yang pertama!</div>`;
+  }
+}
+
+function animateCountUp(id, target) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  let cur = 0;
+  const step = Math.ceil(target / 20);
+  const t = setInterval(() => {
+    cur = Math.min(cur + step, target);
+    el.textContent = cur;
+    if (cur >= target) clearInterval(t);
+  }, 40);
+}
+
+function escapeHtml(str) {
+  return String(str||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function fireConfetti() {
+  const colors = ['#c9a84c','#7b0020','#fff','#e8c97a','#fdf6ec'];
+  for (let i = 0; i < 50; i++) {
+    setTimeout(() => {
+      const el = document.createElement('div');
+      el.className = 'confetti-piece';
+      el.style.cssText = `left:${Math.random()*100}vw;top:-10px;
+        background:${colors[Math.floor(Math.random()*colors.length)]};
+        border-radius:${Math.random()>.5?'50%':'0'};
+        width:${4+Math.random()*8}px;height:${4+Math.random()*8}px;
+        animation-duration:${2+Math.random()*2}s;
+        animation-delay:${Math.random()*.5}s;`;
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 4000);
+    }, i * 40);
+  }
+}
+
+function createParticles() {
+  const cover = document.getElementById('cover');
+  for (let i = 0; i < 15; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.cssText = `left:${10+Math.random()*80}%;bottom:${10+Math.random()*40}%;
+      animation-duration:${4+Math.random()*6}s;animation-delay:${Math.random()*4}s;opacity:0;`;
+    cover.appendChild(p);
+  }
+}
+</script>
+</body>
+</html>
