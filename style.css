@@ -1341,7 +1341,7 @@ body {
 /* ===== BUKTI KHITAN ===== */
 #bukti-section {
   background: var(--white);
-  padding: 60px 24px;
+  padding: 40px 24px;
   text-align: center;
 }
 
@@ -1350,6 +1350,7 @@ body {
   grid-template-columns: 1fr 1fr;
   gap: 16px;
   margin-top: 32px;
+  margin-bottom: 32px;
 }
 
 .bukti-card {
@@ -1377,33 +1378,6 @@ body {
   object-fit: cover;
   object-position: top center;
   display: block;
-}
-
-.bukti-photo-placeholder {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 16px;
-}
-
-.bukti-photo-placeholder svg {
-  width: 40px;
-  height: 40px;
-  stroke: var(--gold);
-  opacity: 0.45;
-}
-
-.bukti-photo-placeholder span {
-  font-family: 'Cinzel', serif;
-  font-size: 9px;
-  letter-spacing: 2px;
-  color: var(--gold);
-  opacity: 0.6;
-  text-align: center;
 }
 
 .bukti-caption {
