@@ -466,6 +466,7 @@ document.addEventListener('DOMContentLoaded', () => {
   startCountdown();
   loadComments();
   createParticles();
+  document.body.style.overflow = 'hidden';
 });
 
 function openInvitation() {
@@ -477,6 +478,7 @@ function openInvitation() {
   cover.style.transform  = 'scale(1.05)';
   setTimeout(() => {
     cover.style.display = 'none';
+    document.body.style.overflow = '';
     main.style.display  = 'block';
     nav.style.display   = 'flex';
     setTimeout(() => document.getElementById('hero').classList.add('animate-in'), 100);

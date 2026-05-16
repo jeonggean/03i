@@ -37,6 +37,7 @@ body {
   justify-content: center;
   position: relative;
   overflow: hidden;
+  touch-action: none;
   padding: 40px 24px;
   text-align: center;
 }
