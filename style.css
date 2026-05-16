@@ -983,7 +983,7 @@ body {
 /* ===== SCROLL TO TOP ===== */
 .scroll-top {
   position: fixed;
-  bottom: 80px; right: 20px;
+  bottom: 150px; right: 16px;
   width: 42px; height: 42px;
   background: var(--maroon);
   color: var(--gold);
@@ -1282,7 +1282,7 @@ body {
 /* ===== MUSIC BUTTON ===== */
 .music-btn {
   position: fixed;
-  bottom: 80px;
+  bottom: 90px;
   right: 16px;
   z-index: 999;
   width: 48px;
@@ -1335,4 +1335,255 @@ body {
 @keyframes bar-bounce {
   from { transform: scaleY(0.4); }
   to   { transform: scaleY(1.2); }
+}
+
+/* ===== BUKTI KHITAN ===== */
+#bukti-section {
+  background: var(--white);
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.bukti-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.bukti-card {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.bukti-card:nth-child(2) { transition-delay: 0.15s; }
+.animate-in .bukti-card { opacity: 1; transform: translateY(0); }
+
+.bukti-photo-wrap {
+  width: 100%;
+  aspect-ratio: 1474 / 1067;
+  border-radius: 8px 8px 4px 4px;
+  overflow: hidden;
+  border: 1.5px solid rgba(201,168,76,0.4);
+  background: linear-gradient(160deg, var(--maroon-mid), var(--maroon-dark));
+  position: relative;
+  box-shadow: 0 6px 24px var(--shadow);
+}
+
+.bukti-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.bukti-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+.bukti-photo-placeholder svg {
+  width: 40px;
+  height: 40px;
+  stroke: var(--gold);
+  opacity: 0.45;
+}
+
+.bukti-photo-placeholder span {
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  opacity: 0.6;
+  text-align: center;
+}
+
+.bukti-caption {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--text-mid);
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* ===== GIFT / AMPLOP DIGITAL ===== */
+#gift-section {
+  background: var(--cream-dark);
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.gift-cards-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.gift-card {
+  background: var(--white);
+  border: 1.5px solid rgba(201,168,76,0.35);
+  border-radius: 8px;
+  padding: 28px 24px;
+  position: relative;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  box-shadow: 0 4px 20px rgba(74,0,16,0.07);
+  overflow: hidden;
+}
+.gift-card:nth-child(2) { transition-delay: 0.15s; }
+.animate-in .gift-card { opacity: 1; transform: translateY(0); }
+
+.gift-card::before,
+.gift-card::after {
+  content: '';
+  position: absolute;
+  width: 16px; height: 16px;
+  border-color: var(--gold);
+  border-style: solid;
+  opacity: 0.4;
+}
+.gift-card::before { top: 8px; left: 8px; border-width: 1.5px 0 0 1.5px; }
+.gift-card::after  { bottom: 8px; right: 8px; border-width: 0 1.5px 1.5px 0; }
+
+.gift-bank-logo {
+  font-family: 'Cinzel', serif;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 4px;
+}
+.gift-bank-logo.bri { color: #003d82; }
+.gift-bank-logo.bca { color: #005baa; }
+
+.gift-bank-name {
+  font-family: 'Lato', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--text-mid);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+
+.gift-account-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--maroon-dark);
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+}
+
+.gift-account-name {
+  font-family: 'Lato', sans-serif;
+  font-size: 12px;
+  color: var(--text-mid);
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.btn-copy {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1px solid var(--maroon);
+  color: var(--maroon);
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 10px 24px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+.btn-copy:hover { background: var(--maroon); color: var(--white); }
+
+/* ===== GALLERY ===== */
+#gallery-section {
+  background: var(--maroon-dark);
+  padding: 60px 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+#gallery-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(201,168,76,0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+#gallery-section .section-title { color: var(--gold-light); }
+#gallery-section .section-sub   { color: rgba(255,255,255,0.5); }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.gallery-item {
+  aspect-ratio: 1 / 1;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1.5px solid rgba(201,168,76,0.3);
+  background: linear-gradient(160deg, rgba(155,16,48,0.4), rgba(74,0,16,0.6));
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  position: relative;
+  overflow: hidden;
+}
+.gallery-item:nth-child(1) { transition-delay: 0s; }
+.gallery-item:nth-child(2) { transition-delay: 0.1s; }
+.gallery-item:nth-child(3) { transition-delay: 0.2s; }
+.gallery-item:nth-child(4) { transition-delay: 0.3s; }
+.animate-in .gallery-item { opacity: 1; transform: scale(1); }
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.gallery-item:hover img { transform: scale(1.06); }
+
+.gallery-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.gallery-placeholder svg {
+  width: 36px;
+  height: 36px;
+  stroke: var(--gold);
+  opacity: 0.35;
+}
+
+.gallery-placeholder span {
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  opacity: 0.5;
 }
